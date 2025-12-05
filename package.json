@@ -1,0 +1,22 @@
+{
+  "name": "exercise-tracker",
+  "version": "1.0.0",
+  "description": "FreeCodeCamp Exercise Tracker Microservice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "freecodecamp",
+    "microservice",
+    "exercise-tracker"
+  ],
+  "author": "Alejandro Recalde",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0"
+  },
+  "type": "commonjs"
+}
